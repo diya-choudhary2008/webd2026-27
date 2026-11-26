@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title> MYCODE4 </title>
+    </head>
+    <body>
+        <h1 align = center > Hotel room booking</h1>
+        <form align = center >
+            <fieldset>
+           <label for="name"> full Name:</label>
+           <input type="text" id="name" name="name" placeholder="enter your full name" required><br><br>
+           <label for = "email">Email:</label>
+           <input type="email" id="email" name="email" placeholder="enter your email"><br><br>
+           <label for="phone" > phone number:</label>
+           <input type="tel" id="phone" name="phone" placeholder="enter your phone number" required><br><br>
+           <label for="checkin">check-in date:</label>
+           <input type="date" id="checkin" name="checkin" required><br><br>
+           <label for="checkout">check-out date:</label>
+           <input type="date" id="checkout" name="checkout" required><br><br>
+           <label for="Roomtype" > Roomtype:</label>
+           <input id="room" name="room" required><br><br>
+           <select id="room" name="room" required>
+            <option> Select a room type </option>
+            <option> single room </option>
+            <option> doubke room </option>
+            <option> suite room </option>
+           </select>
+           <br><br>
+           <label for="guest"> number of guest:</label>
+           <input type="number" id="guests" min="1" ma="10" required><br><br>
+           <label for="requests"> Special requests:</label>
+           <textarea id = "requests" name="requests" rows="4" cols="30" placeholder="Enter any special request"> 
+           </textarea><br><br>
+           <button type="submit">  book now </button>
+            <button type="reset">  Reset  </button>
+           </fieldset>
+           </form>
+    </body>
+           
+        
+    
