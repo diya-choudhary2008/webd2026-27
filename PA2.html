@@ -1,0 +1,334 @@
+<html>
+<head>
+
+    <title>Restraunt menu webpage </title>
+
+    <style>
+
+        body {
+            background-color: ivory;
+            font-family: arial;
+            margin: 0;
+            padding: 0;
+        }
+         header {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            color: golden;
+            font-size: 38px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: beige;
+            font-size: 16px;
+        }
+
+        nav {
+            background-color: brown;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+     h2 {
+            color: saddlebrown;
+            text-align: center;
+            font-size: 32px;
+            margin-top: 35px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: dimgray;
+            margin-bottom: 30px;
+        }
+
+        .menu-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            padding: 20px;
+        }
+
+
+       
+
+        .food-card {
+            background-color: white;
+            width: 280px;
+            text-align: center;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 12px silver;
+        }
+
+
+        
+
+        .food-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+
+        
+
+        .food-card h3 {
+            color: saddlebrown;
+            font-size: 22px;
+        }
+
+
+
+
+        .food-card p {
+            color: dimgray;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+
+       
+
+        .food-card h4 {
+            color: darkgoldenrod;
+            font-size: 23px;
+            margin: 12px;
+        }
+
+
+        
+
+        .rating {
+            color: goldenrod !important;
+            font-weight: bold;
+        }
+
+
+       
+
+        button {
+            background-color: saddlebrown;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: gold;
+            color: black;
+        }
+
+
+      
+        footer {
+            background-color: black;
+            color: goldenrod;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    
+
+    <header>
+
+        <h1>ROYAL TASTE</h1>
+
+        <p>Experience Luxury in Every Bite</p>
+
+    </header>
+
+
+   
+
+    <nav>
+
+        <a href="#">Home</a>
+
+        <a href="#menu">Our Menu</a>
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+     <h2 id="menu">Our Special Menu</h2>
+
+    <p class="subtitle">
+        Delicious Food Made With Love 
+    </p>
+
+
+   
+
+    <div class="menu-container">
+
+
+        
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Cheese Burger">
+
+            <h3>Cheese Burger</h3>
+
+            <p>
+                Juicy burger topped with melted cheese,
+                fresh lettuce and special sauce.
+            </p>
+             <h4>₹149</h4>
+
+            <p class="rating">★ 4.5 / 5</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+      
+
+         <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=500" alt="Margherita Pizza">
+
+            <h3>Margherita Pizza</h3>
+
+            <p>
+                Freshly baked pizza topped with cheese,
+                tomato and delicious herbs.
+            </p>
+
+            <h4>₹249</h4>
+
+            <p class="rating">★ 4.7 / 5</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+
+
+                <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500" alt="White Sauce Pasta">
+
+            <h3>White Sauce Pasta</h3>
+
+            <p>
+                Creamy pasta prepared with white sauce,
+                cheese and fresh herbs.
+            </p>
+
+            <h4>₹199</h4>
+
+            <p class="rating">★ 4.6 / 5</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500" alt="Hakka Noodles">
+
+            <h3>Hakka Noodles</h3>
+
+            <p>
+                Tasty noodles mixed with fresh vegetables
+                and special Chinese sauces.
+            </p>
+
+            <h4>₹129</h4>
+
+            <p class="rating">★ 4.3 / 5</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500" alt="Veg Pizza">
+
+            <h3>Veggie Pizza</h3>
+
+            <p>
+                Delicious pizza loaded with fresh vegetables,
+                cheese and tasty toppings.
+            </p>
+
+            <h4>₹229</h4>
+
+            <p class="rating">★ 4.8 / 5</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+
+
+        <div class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500" alt="Fresh Salad">
+
+            <h3>Fresh Salad</h3>
+
+            <p>
+                Healthy and refreshing salad prepared
+                with fresh seasonal vegetables.
+            </p>
+
+            <h4>₹99</h4>
+
+            <p class="rating">★ 4.2 / 5</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+
+    </div>
+
+
+    
+    <footer id="contact">
+
+        <h3>ROYAL TASTE RESTAURANT</h3>
+
+        <p>Good Food | Good Mood | Great Experience</p>
+
+        <p>© 2026 Royal Taste. All Rights Reserved.</p>
+
+    </footer>
+
+
+</body>
+</html>
+
+        
+
